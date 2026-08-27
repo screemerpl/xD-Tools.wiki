@@ -22,6 +22,19 @@ The middle of the window is the page you are editing, drawn at its real physical
 > [!NOTE]
 > All three panels can be closed and reopened from the **View** menu, and dragged out into floating windows.
 
+## While something is recording
+
+Recording, ripping, burning and title-writing each happen in a window of their own - and each of those windows has a **Hide** button. Hide it and the work carries on: the main window becomes usable again, and a progress bar appears along the bottom, above the status bar. It shows overall progress, the current track where there is one, a **Stop** button, and **Show recording window** to bring the window back.
+
+The bar stays for as long as that window is open, even once the work itself has finished - it is the only way back to a window you have hidden, so it does not go away until the window does.
+
+> [!NOTE]
+> Only one of these can run at a time. While one is going, starting another - or closing xD-Tools - is refused: they would be fighting over the same adapter, drive or sound device.
+
+## Which project is open
+
+Once a project has been saved, the title bar shows its file name - *Kind of Blue - xD-Tools*. That name is in the taskbar and Alt+Tab too, which is what tells two xD-Tools windows apart. A project you have not saved yet has no file name to show, so it stays *xD-Tools - Retro Media Studio*.
+
 ## Moving, scaling and rotating
 
 - Drag an item's **body** to move it.

@@ -2,7 +2,7 @@
 
 Designing labels, recording MiniDiscs and cassettes, burning CD-Rs, and titling discs.
 
-_Version 0.3.2, Artur "Screemer" Jakubowicz_
+_Version 0.3.3, Artur "Screemer" Jakubowicz_
 
 ## Contents
 

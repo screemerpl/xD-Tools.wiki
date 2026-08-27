@@ -37,6 +37,8 @@ Fill in the **Artist** column only when the tracks are by different performers. 
 
 Select a track and the small transport bar under the list lets you **Play/Pause** it through the computer's own default output - not the recording sink above, so it works even when that is a digital feed with nothing else listening on it. Drag the slider to check a particular passage, and **Prev/Next** step through the album without going back to the list. It is there to catch a wrong file or a bad edit before forty minutes goes down onto the disc, not to audition the whole album end to end.
 
+The player switches off while a recording is actually running - it plays through the computer's default output, which may be the very device feeding the deck.
+
 ## What happens
 
 1. xD-Tools shows the playlist and its total time, and warns if it will not fit on an 80-minute disc in SP.
