@@ -11,7 +11,7 @@
 - [The software remote](09-The-software-remote)
 - [Writing titles onto the disc](10-Writing-titles-onto-the-disc)
 - [Recording an album to MiniDisc](11-Recording-an-album-to-MiniDisc)
-- [Recording a CD](12-Recording-a-CD)
+- [Ripping a CD](12-Ripping-a-CD)
 - [Burning an audio CD](13-Burning-an-audio-CD)
 - [Recording a folder of files](14-Recording-a-folder-of-files)
 - [Recording a cassette](15-Recording-a-cassette)

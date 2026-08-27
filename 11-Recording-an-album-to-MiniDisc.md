@@ -1,6 +1,6 @@
 # Recording an album to MiniDisc
 
-Recording to MiniDisc is one shared window reached from three different starting points - **Record CD to MiniDisc...**, **Record Folder to MiniDisc...**, and Telegram's **Record from Audio Folder...** (its own chapter) - depending on where the tracks come from. This chapter covers what happens once you are in it, whichever door got you there: it arms the deck, plays the album through xD-Tools' own audio engine, watches it to the end, writes the titles, and lays out both labels from the album's own artwork.
+Recording to MiniDisc is one shared window reached from two starting points - **Record Folder to MiniDisc...** for an album you point at yourself, and **Record from Rip/Download Folder to MiniDisc...** for whatever a CD rip or a Telegram download has left in the audio folder. This chapter covers what happens once you are in it, whichever door got you there: it arms the deck, plays the album through xD-Tools' own audio engine, watches it to the end, writes the titles, and lays out both labels from the album's own artwork.
 
 > [!NOTE]
 > **This needs the MDRem adapter, and the entries only appear once it is enabled in Window > Settings...** The adapter is what puts the deck into record and what marks the tracks. Without one, recording means pressing record on the deck yourself and letting its own LEVEL-SYNC decide where the tracks begin - xD-Tools has no part in that.

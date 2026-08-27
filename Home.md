@@ -2,7 +2,7 @@
 
 Designing labels, recording MiniDiscs and cassettes, burning CD-Rs, and titling discs.
 
-_Version 0.3.3, Artur "Screemer" Jakubowicz_
+_Version 0.3.4, Artur "Screemer" Jakubowicz_
 
 ## Contents
 
@@ -17,7 +17,7 @@ _Version 0.3.3, Artur "Screemer" Jakubowicz_
 9. [The software remote](09-The-software-remote)
 10. [Writing titles onto the disc](10-Writing-titles-onto-the-disc)
 11. [Recording an album to MiniDisc](11-Recording-an-album-to-MiniDisc)
-12. [Recording a CD](12-Recording-a-CD)
+12. [Ripping a CD](12-Ripping-a-CD)
 13. [Burning an audio CD](13-Burning-an-audio-CD)
 14. [Recording a folder of files](14-Recording-a-folder-of-files)
 15. [Recording a cassette](15-Recording-a-cassette)

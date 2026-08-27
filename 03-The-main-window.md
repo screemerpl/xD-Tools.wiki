@@ -11,6 +11,8 @@ The middle of the window is the page you are editing, drawn at its real physical
 - **Zoom In / Zoom Out / 100% / Fit** on the toolbar, or Ctrl with the mouse wheel, or Ctrl+= and Ctrl+-.
 - **Grayscale** previews the page the way a black-and-white print will look, with brightness and contrast sliders that appear next to it. It is view-only - the canvas goes read-only while it is on - and what you dial in here is what Export Print PNG (Grayscale) will use.
 
+Above the canvas are two toolbars. The upper one is the ordinary file and edit row every program has - New, Open, Save, Print, Undo, Redo, Cut, Copy, Paste and Delete - and every button on it is the same command as the menu entry of the same name, with the same keyboard shortcut. The lower one belongs to the page in front of you: which page, which template, the zoom controls and the grayscale preview.
+
 ## The three panels
 
 **Tools** (left) adds things to the page: text, a filled rectangle, an image from a file, an image from the built-in gallery, or text taken straight from the project's metadata. **Metadata...** - the album's own details - lives here too, beside the layers it feeds. Below the separator are the four page-wide operations - Clip Layers, Bake Layers, Save as Template and Auto-Layout. Every button is icon-only; hover for its name.
@@ -24,7 +26,10 @@ The middle of the window is the page you are editing, drawn at its real physical
 
 ## While something is recording
 
-Recording, ripping, burning and title-writing each happen in a window of their own - and each of those windows has a **Hide** button. Hide it and the work carries on: the main window becomes usable again, and a progress bar appears along the bottom, above the status bar. It shows overall progress, the current track where there is one, a **Stop** button, and **Show recording window** to bring the window back.
+Recording, ripping, burning and title-writing each happen in a window of their own - and while one of them is working, its **close button (X)** puts the window away instead of stopping it. The work carries on: the main window becomes usable again, and a progress bar appears along the bottom, above the status bar. It shows overall progress, the current track where there is one, a **Stop** button, and **Show recording window** to bring the window back.
+
+> [!NOTE]
+> With nothing running, X closes the window as it does anywhere else. Stopping the work is what **Stop** is for - and the button beside it says **Cancel** while something is running and **Close** when it is not, so the one that throws the work away and the one that merely shuts a finished window never look alike.
 
 The bar stays for as long as that window is open, even once the work itself has finished - it is the only way back to a window you have hidden, so it does not go away until the window does.
 

@@ -1,6 +1,6 @@
 # Recording a cassette
 
-**Record CD to Cassette...**, **Record Folder to Cassette...** and Telegram's **Record from Audio Folder...** - the same three entry points the MiniDisc chapter covers - lead here instead on a cassette project, and record an album onto a compact cassette one side at a time. It is the odd one out among the recording flows, and in a way that decides everything about it: **the deck is yours to operate**. There is no adapter for a tape deck and no cable that presses its buttons, so xD-Tools plays the right tracks at the right moment and tells you, in as many words, what to press and when.
+**Record Folder to Cassette...** and **Record from Rip/Download Folder to Cassette...** - the same entry points the MiniDisc chapter covers - lead here instead on a cassette project, and record an album onto a compact cassette one side at a time. It is the odd one out among the recording flows, and in a way that decides everything about it: **the deck is yours to operate**. There is no adapter for a tape deck and no cable that presses its buttons, so xD-Tools plays the right tracks at the right moment and tells you, in as many words, what to press and when.
 
 > [!NOTE]
 > This needs **no MDRem adapter at all** - just an output device chosen in Window > Settings... > Cassette audio output device (its own setting, independent of MiniDisc's). The entries appear whenever the open project is a cassette one, whether or not the adapter is switched on.

@@ -37,9 +37,11 @@ The LED is driven by an NPN transistor as a low-side switch, because tens of mil
 
 *Window > Settings. The audio output devices are separate from the adapter - recording needs a device, not the infrared connection.*
 
+Settings is one window with its groups listed down the left. **General** is everything here; **Telegram** is the bot account (its own chapter). Whichever group is on screen, **OK** saves all of them.
+
 **Detect** asks every serial port on the machine whether an MDRem answers on it. It has to work that way: the board reports the USB ID `2E8A:0003`, which is also its own bootloader's and other Waveshare boards', so the only reliable identification is the device replying to a `PING`.
 
-Three things appear once the checkbox is ticked: **Upload Tracklist** in the Metadata dialog, **Remote...** on the Window menu, and the MiniDisc-specific entries in **Recording** - Record CD/Folder to MiniDisc and Erase MiniDisc, both of which need the adapter to arm the deck.
+Three things appear once the checkbox is ticked: **Upload Tracklist** in the Metadata dialog, **Remote...** on the Window menu, and the MiniDisc entries in **Recording** - Record Folder to MiniDisc and Record from Rip/Download Folder to MiniDisc, both of which need the adapter to arm the deck. **Source > Rip Audio CD...** is not among them: ripping ends at files on disk and never touches the deck.
 
 > [!NOTE]
 > **MiniDisc audio output device** and **Cassette audio output device**, on the same page, are deliberately *not* tied to the checkbox - a cassette needs an output device whether or not the adapter is enabled, since nothing about recording onto one goes through MDRem at all. Each keeps its own choice, because a digital S/PDIF feed for one deck and an analogue line-out for the other are routinely different physical outputs. **Recording gain** (default -5 dB) backs the output level off a little before it leaves the computer, so a hot digital source has no chance to clip on the way in; it does not affect the audition player below.

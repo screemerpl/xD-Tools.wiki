@@ -1,9 +1,11 @@
-# Recording a CD
+# Ripping a CD
 
-**Recording > Record CD to {medium}...** copies an audio CD, then records what it copied - onto a MiniDisc or a cassette, whichever the open project is for. It reads the disc, works out what album it is, extracts every track to a file, and once ripping finishes asks whether to **Record Now** or **Just Metadata** - the second brings the album's title and track list into the project without recording anything, for whoever wants the label right without a deck to hand right now. Recording Now hands the ripped files straight to the recording window you already know from the previous chapter - the same arming, the same track marks, the same titling.
+**Source > Rip Audio CD...** copies an audio CD to files. It reads the disc, works out what album it is, extracts every track, and stops there - it offers to bring the album's title and track list into the project, tells you where the files went, and that is the end of it.
+
+Recording those files is a separate step you start yourself, from **Recording > Record from Rip/Download Folder to {medium}...** - the ordinary recording window the previous chapter describes, with the same arming, the same track marks and the same titling. The two used to be one unbroken run, which meant a copy could only be had by starting a recording; a rip is worth having on its own, and the disc is in the drive now whether or not the deck is free.
 
 > [!NOTE]
-> **Recording needs the MDRem adapter**, and the entry only appears once it is enabled - reading a CD does not need it, but choosing Record Now does. **Just Metadata never needs the adapter at all**, which is why the entry stays available on a cassette project too, adapter or not.
+> **Ripping needs no MDRem adapter and no particular kind of project**, which is why it sits in the Source menu with nothing hidden or renamed for the medium. Only the recording that may follow needs the adapter, and only on a MiniDisc project.
 
 ## Why it copies the disc first
 
@@ -21,7 +23,7 @@ Copying first moves every read error to a point where it costs a re-read and not
 2. Press **Read Disc**. xD-Tools reads the table of contents and looks the disc up on MusicBrainz, which identifies it from the lengths of its tracks - a CD carries no text of its own.
 3. Check what came back. If several pressings match, pick the right one from **Release**; the track titles and the cover art change with it.
 4. Correct anything wrong. The titles are editable, and they are what gets written into the files and later onto the MiniDisc.
-5. Press **Rip and Record**, then choose **Record Now** or **Just Metadata** once the copy finishes.
+5. Press **Rip**. When the copy finishes, xD-Tools names the folder the files went into and asks whether to bring the album's title and track list into the project.
 
 > [!NOTE]
 > A disc that is not in MusicBrainz - anything home-burned, and plenty of obscure releases - simply comes back with numbered placeholder titles for you to type over. Nothing else about the process changes.
@@ -59,4 +61,4 @@ Ripped files are **never deleted automatically**, by this or anything else in xD
 - When you stop adding discs, the recording that follows records the whole set at once.
 
 > [!NOTE]
-> You can stop after any disc: the question offers to carry on or to record what has been ripped so far.
+> You can stop after any disc: the question offers to carry on or to keep what has been ripped so far.
