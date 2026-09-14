@@ -2,7 +2,7 @@
 
 Designing labels, recording MiniDiscs and cassettes, burning CD-Rs, and titling discs.
 
-_Version 0.3.4, Artur "Screemer" Jakubowicz_
+_Version 0.3.5, Artur "Screemer" Jakubowicz_
 
 ## Contents
 
@@ -16,12 +16,13 @@ _Version 0.3.4, Artur "Screemer" Jakubowicz_
 8. [The MDRem adapter](08-The-MDRem-adapter)
 9. [The software remote](09-The-software-remote)
 10. [Writing titles onto the disc](10-Writing-titles-onto-the-disc)
-11. [Recording an album to MiniDisc](11-Recording-an-album-to-MiniDisc)
-12. [Ripping a CD](12-Ripping-a-CD)
-13. [Burning an audio CD](13-Burning-an-audio-CD)
-14. [Recording a folder of files](14-Recording-a-folder-of-files)
-15. [Recording a cassette](15-Recording-a-cassette)
-16. [Erasing a disc](16-Erasing-a-disc)
-17. [Experimental: downloading from a Telegram bot](17-Experimental-downloading-from-a-Telegram-bot)
-18. [Troubleshooting](18-Troubleshooting)
-19. [Appendix: the MDRem command set](19-Appendix-the-MDRem-command-set)
+11. [NetMD: driving a deck over USB](11-NetMD-driving-a-deck-over-USB)
+12. [Recording an album to MiniDisc](12-Recording-an-album-to-MiniDisc)
+13. [Ripping a CD](13-Ripping-a-CD)
+14. [Burning an audio CD](14-Burning-an-audio-CD)
+15. [Recording a folder of files](15-Recording-a-folder-of-files)
+16. [Recording a cassette](16-Recording-a-cassette)
+17. [Erasing a disc](17-Erasing-a-disc)
+18. [Experimental: downloading from a Telegram bot](18-Experimental-downloading-from-a-Telegram-bot)
+19. [Troubleshooting](19-Troubleshooting)
+20. [Appendix: the MDRem command set](20-Appendix-the-MDRem-command-set)

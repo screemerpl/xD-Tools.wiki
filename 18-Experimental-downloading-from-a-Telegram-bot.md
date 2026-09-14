@@ -18,6 +18,8 @@ xD-Tools can hold a conversation with a Telegram bot **you run yourself**, downl
 
 **Window > Settings > Telegram** is where the bot lives. **Bot username** is the bot you want to talk to, `@something`. Downloaded files land in **General > CD rip folder** - the same folder a CD rip uses, since both are raw material for a recording rather than a music library; there is no separate Telegram folder setting any more.
 
+**Simultaneous downloads** caps how many files download at once (2 by default). Telegram's own transfer is bound by round-trip time per file, not by how much bandwidth is free, so a higher number does not always mean faster - it is a knob to try, not a promise.
+
 > [!NOTE]
 > There is no API ID or API Hash to fill in. xD-Tools carries its own, so signing in is the only step. If a build ever ships without them it says so plainly instead of failing to connect.
 
